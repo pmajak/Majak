@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>Úvod - Můj web</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; display: flex; }
+        .sidebar {
+            width: 20%;
+            background-color: #f4f4f4;
+            padding: 20px;
+            height: 100vh;
+            border-right: 1px solid #ddd;
+        }
+        .content {
+            width: 75%;
+            padding: 20px;
+        }
+        ul.menu {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul.menu li { margin-bottom: 10px; }
+        ul.menu a { text-decoration: none; color: #0066cc; font-weight: bold; }
+        ul.menu a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h3>Menu</h3>
+        <ul class="menu">
+            <li><a href="majak.html">Úvod</a></li>
+            <li><a href="basen.html">Báseň</a></li>
+        </ul>
+    </div>
+
+    <div class="content">
+        <h1>Úvod</h1>
+        <p>Ahoj Honzo! Vítej na své hlavní stránce s názvem Maják.</p>
+        <p>Pomocí menu vlevo se můžeš přepnout na svou báseň.</p>
+    </div>
+
+</body>
+</html>
